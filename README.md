@@ -1,6 +1,6 @@
 # Hello,👋 I'm Rutuja Jogdand
 # 💫 About Me:
-<br>👩🏻‍💻 Pronouns: She/Her<br>💼 I’m currently working as a Frontend Engineer at Buzzfind Tech.<br>🎒 I've done almost 2-3 internships in frontend primarily.<br>🧭 I love exploring and working both in frontend and backend.<br>🎭 I love speaking at events and connecting with people.<br><br>technologies<br>HTML, SCSS, CSS, Angular, NodeJs, RestAPI, MongoDB, Typescript, Javascript
+<br>👩🏻‍💻 Pronouns: She/Her<br>💼 I’m currently working as a Sotware Engineer II at Buzzfind Tech.<br>🎒 I've done almost 2-3 internships in frontend primarily.<br>🧭 I love exploring and working both in frontend and backend.<br>🎭 I love speaking at events and connecting with people.<br><br>technologies<br>HTML, SCSS, CSS, Angular, NodeJs, RestAPI, MongoDB, Typescript, Javascript
 
 
 ## 🌐 Socials:
